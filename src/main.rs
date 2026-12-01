@@ -1,3 +1,4 @@
+pub mod equivalence;
 pub mod union_find;
 
 fn main() {
